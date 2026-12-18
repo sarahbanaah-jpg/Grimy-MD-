@@ -20,7 +20,7 @@ const prefixRaw = (env.PREFIX ?? '.').trim();
 const prefixes = prefixRaw.toLowerCase() === 'none' ? [] : [...new Set(prefixRaw.replace(/\s+/g, ''))];
 
 const MODES = ['public', 'self', 'private'];
-const mode = (env.BOT_MODE ?? 'public').trim().toLowerCase();
+const mode = (env.BOT_MODE ?? 'self').trim().toLowerCase();
 
 export const config = Object.freeze({
   bot: {
