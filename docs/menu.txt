@@ -1,0 +1,538 @@
+╭━━━━━━━━━━━━━━━━━━━━╮
+   ❖ ɢʀɪᴍʏ ᴍᴅ ❖
+   ᴠᴇʀꜱɪᴏɴ 1.0.0
+╰━━━━━━━━━━━━━━━━━━━━╯
+
+👤 ᴜꜱᴇʀ: Owner
+🌐 ᴍᴏᴅᴇ: PUBLIC
+⏱ ᴜᴘᴛɪᴍᴇ: 0s
+⚡ ᴄᴏᴍᴍᴀɴᴅꜱ: 66
+🔑 ᴘʀᴇꜰɪx: .
+
+┏━━━ ᴍᴀɪɴ ━━━┓
+┃ ⌁ .alive
+┃ ⌁ .help
+┃ ⌁ .menu
+┃ ⌁ .owner
+┃ ⌁ .ping
+┃ ⌁ .profile
+┃ ⌁ .stats
+┃ ⌁ .uptime
+┗━━━━━━━━━━━━━━━━━━━━┛
+┏━━━ ᴀɪ ━━━┓
+┃ ⌁ .ai
+┃ ⌁ .imagine
+┗━━━━━━━━━━━━━━━━━━━━┛
+┏━━━ ꜱᴛɪᴄᴋᴇʀ ━━━┓
+┃ ⌁ .sticker
+┃ ⌁ .take
+┃ ⌁ .toimage
+┃ ⌁ .tovideo
+┗━━━━━━━━━━━━━━━━━━━━┛
+┏━━━ ᴛᴏᴏʟꜱ ━━━┓
+┃ ⌁ .calc
+┃ ⌁ .define
+┃ ⌁ .github
+┃ ⌁ .lyrics
+┃ ⌁ .npm
+┃ ⌁ .qr
+┃ ⌁ .translate
+┃ ⌁ .vv
+┃ ⌁ .weather
+┃ ⌁ .wiki
+┗━━━━━━━━━━━━━━━━━━━━┛
+┏━━━ ɢʀᴏᴜᴘ ━━━┓
+┃ ⌁ .add
+┃ ⌁ .antilink
+┃ ⌁ .demote
+┃ ⌁ .gclink
+┃ ⌁ .goodbye
+┃ ⌁ .groupinfo
+┃ ⌁ .hidetag
+┃ ⌁ .kick
+┃ ⌁ .leave
+┃ ⌁ .mute
+┃ ⌁ .promote
+┃ ⌁ .resetlink
+┃ ⌁ .setdesc
+┃ ⌁ .setname
+┃ ⌁ .tagall
+┃ ⌁ .unmute
+┃ ⌁ .welcome
+┗━━━━━━━━━━━━━━━━━━━━┛
+┏━━━ ꜰᴜɴ ━━━┓
+┃ ⌁ .8ball
+┃ ⌁ .dare
+┃ ⌁ .fact
+┃ ⌁ .flip
+┃ ⌁ .joke
+┃ ⌁ .meme
+┃ ⌁ .pick
+┃ ⌁ .quote
+┃ ⌁ .rate
+┃ ⌁ .roll
+┃ ⌁ .ship
+┃ ⌁ .truth
+┗━━━━━━━━━━━━━━━━━━━━┛
+┏━━━ ᴏᴡɴᴇʀ ━━━┓
+┃ ⌁ .allow
+┃ ⌁ .ban
+┃ ⌁ .broadcast
+┃ ⌁ .eval
+┃ ⌁ .exec
+┃ ⌁ .join
+┃ ⌁ .mode
+┃ ⌁ .owners
+┃ ⌁ .prefix
+┃ ⌁ .reload
+┃ ⌁ .restart
+┃ ⌁ .setbotname
+┃ ⌁ .setpp
+┗━━━━━━━━━━━━━━━━━━━━┛
+
+› ᴛʏᴘᴇ *.help <command>* ꜰᴏʀ ᴅᴇᴛᴀɪʟꜱ
+› ᴛʏᴘᴇ *.menu all* ᴛᴏ ꜱᴇᴇ ʜɪᴅᴅᴇɴ ᴄᴏᴍᴍᴀɴᴅꜱ
+
+============================================================
+
+[MAIN]
+  .alive        Show a quick status of the bot.  (aliases: .hello, .bot)
+                usage: *.alive*
+Show a quick status of the bot.
+• Category: main
+• Usage: .alive
+• Aliases: .hello, .bot
+  .help         Show help for a single command.  (aliases: .h)
+                usage: *.help*
+Show help for a single command.
+• Category: main
+• Usage: .help <command>
+• Aliases: .h
+  .menu         Show every command I understand.  (aliases: .commands, .m)
+                usage: *.menu*
+Show every command I understand.
+• Category: main
+• Usage: .menu [all]
+• Aliases: .commands, .m
+  .owner        Show the owner contact card.  (aliases: .creator)
+                usage: *.owner*
+Show the owner contact card.
+• Category: main
+• Usage: .owner
+• Aliases: .creator
+  .ping         Check bot response speed.  (aliases: .p)
+                usage: *.ping*
+Check bot response speed.
+• Category: main
+• Usage: .ping
+• Aliases: .p
+  .profile      Show the profile picture of you or someone else.  (aliases: .pp, .getpp)
+                usage: *.profile*
+Show the profile picture of you or someone else.
+• Category: main
+• Usage: .profile [@user or reply]
+• Aliases: .pp, .getpp
+  .stats        Show bot statistics.  (aliases: .botstats)
+                usage: *.stats*
+Show bot statistics.
+• Category: main
+• Usage: .stats
+• Aliases: .botstats
+  .uptime       How long the bot has been running.  (aliases: .up)
+                usage: *.uptime*
+How long the bot has been running.
+• Category: main
+• Usage: .uptime
+• Aliases: .up
+
+[AI]
+  .ai           Talk to an AI assistant. It remembers the conversation in each chat.  (aliases: .chat, .ask, .gpt)
+                usage: *.ai*
+Talk to an AI assistant. It remembers the conversation in each chat.
+• Category: ai
+• Usage: .ai <question>   |   .ai reset   (or reply to a message)
+• Aliases: .chat, .ask, .gpt
+  .imagine      Generate an image from a text prompt (needs AI_API_KEY).  (aliases: .draw, .imagegen)
+                usage: *.imagine*
+Generate an image from a text prompt (needs AI_API_KEY).
+• Category: ai
+• Usage: .imagine <description>
+• Aliases: .draw, .imagegen
+
+[STICKER]
+  .sticker      Turn an image, GIF or short video into a WhatsApp sticker.  (aliases: .s, .stiker, .make)
+                usage: *.sticker*
+Turn an image, GIF or short video into a WhatsApp sticker.
+• Category: sticker
+• Usage: .sticker [full|crop|circle|rounded]  (reply to or attach media)
+• Aliases: .s, .stiker, .make
+  .take         Change the pack name / author shown on a sticker.  (aliases: .wm, .steal)
+                usage: *.take*
+Change the pack name / author shown on a sticker.
+• Category: sticker
+• Usage: .take <pack> | <author>  (reply to a sticker; leave both out to use my defaults)
+• Aliases: .wm, .steal
+  .toimage      Convert a sticker into a normal image.  (aliases: .toimg, .topng)
+                usage: *.toimage*
+Convert a sticker into a normal image.
+• Category: sticker
+• Usage: .toimage  (reply to a sticker)
+• Aliases: .toimg, .topng
+  .tovideo      Turn a sticker into a short MP4 video.  (aliases: .tovid, .tomp4)
+                usage: *.tovideo*
+Turn a sticker into a short MP4 video.
+• Category: sticker
+• Usage: .tovideo  (reply to a sticker)
+• Aliases: .tovid, .tomp4
+
+[TOOLS]
+  .calc         Evaluate a math expression.  (aliases: .math, .calculate)
+                usage: *.calc*
+Evaluate a math expression.
+• Category: tools
+• Usage: .calc 2+2*5, sqrt(144), 15% of 80, sin(pi/2)
+• Aliases: .math, .calculate
+  .define       Look up the meaning of an English word.  (aliases: .dictionary, .meaning)
+                usage: *.define*
+Look up the meaning of an English word.
+• Category: tools
+• Usage: .define <word>
+• Aliases: .dictionary, .meaning
+  .github       Show info about a GitHub repository.  (aliases: .gh, .repo)
+                usage: *.github*
+Show info about a GitHub repository.
+• Category: tools
+• Usage: .github <owner/repo>
+• Aliases: .gh, .repo
+  .lyrics       Find lyrics for a song.  (aliases: .lyric)
+                usage: *.lyrics*
+Find lyrics for a song.
+• Category: tools
+• Usage: .lyrics <song title> [artist]
+• Aliases: .lyric
+  .npm          Show info about an npm package.  (aliases: .npmpkg)
+                usage: *.npm*
+Show info about an npm package.
+• Category: tools
+• Usage: .npm <package>
+• Aliases: .npmpkg
+  .qr           Create a QR code from text or a link.  (aliases: .qrcode)
+                usage: *.qr*
+Create a QR code from text or a link.
+• Category: tools
+• Usage: .qr <text or link>
+• Aliases: .qrcode
+  .translate    Translate text to another language.  (aliases: .tr, .tl)
+                usage: *.translate*
+Translate text to another language.
+• Category: tools
+• Usage: .translate <language code> <text>  (or reply to a message; defaults to English)
+• Aliases: .tr, .tl
+  .vv           Resend a view-once photo, video or voice note.  (aliases: .viewonce, .reveal)
+                usage: *.vv*
+Resend a view-once photo, video or voice note.
+• Category: tools
+• Usage: .vv  (reply to a view-once message)
+• Aliases: .viewonce, .reveal
+  .weather      Current weather and today forecast for a city.  (aliases: .w)
+                usage: *.weather*
+Current weather and today forecast for a city.
+• Category: tools
+• Usage: .weather <city>
+• Aliases: .w
+  .wiki         Quick summary from Wikipedia.  (aliases: .wikipedia)
+                usage: *.wiki*
+Quick summary from Wikipedia.
+• Category: tools
+• Usage: .wiki <topic>
+• Aliases: .wikipedia
+
+[GROUP]
+  .add          Add people to the group by phone number.  (aliases: .inviteuser)
+                usage: *.add*
+Add people to the group by phone number.
+• Category: group
+• Usage: .add <number with country code>
+• Aliases: .inviteuser
+• Requires: group admins, bot must be an admin, groups only
+  .antilink     Delete links posted by non-admins, or warn/kick the poster.  (aliases: .autolink)
+                usage: *.antilink*
+Delete links posted by non-admins, or warn/kick the poster.
+• Category: group
+• Usage: .antilink on|off|set delete|warn|kick|max <2-10>
+• Aliases: .autolink
+• Requires: group admins, groups only
+  .demote       Remove admin rights from members.  (aliases: .unadmin)
+                usage: *.demote*
+Remove admin rights from members.
+• Category: group
+• Usage: .demote @user  (or reply to a message)
+• Aliases: .unadmin
+• Requires: group admins, bot must be an admin, groups only
+  .gclink       Get the invite link of this group.  (aliases: .link, .invite)
+                usage: *.gclink*
+Get the invite link of this group.
+• Category: group
+• Usage: .gclink
+• Aliases: .link, .invite
+• Requires: group admins, bot must be an admin, groups only
+  .goodbye      Turn goodbye messages on/off and customize them.  (aliases: .setgoodbye)
+                usage: *.goodbye*
+Turn goodbye messages on/off and customize them.
+• Category: group
+• Usage: .goodbye on|off|set <text>|reset|preview
+• Aliases: .setgoodbye
+• Requires: group admins, groups only
+  .groupinfo    Show information about this group.  (aliases: .ginfo, .gcinfo)
+                usage: *.groupinfo*
+Show information about this group.
+• Category: group
+• Usage: .groupinfo
+• Aliases: .ginfo, .gcinfo
+• Requires: groups only
+  .hidetag      Mention everyone without showing their names.  (aliases: .ht, .silent)
+                usage: *.hidetag*
+Mention everyone without showing their names.
+• Category: group
+• Usage: .hidetag <message>
+• Aliases: .ht, .silent
+• Requires: group admins, groups only
+  .kick         Remove members from the group.  (aliases: .remove)
+                usage: *.kick*
+Remove members from the group.
+• Category: group
+• Usage: .kick @user  (or reply to a message, or type a number)
+• Aliases: .remove
+• Requires: group admins, bot must be an admin, groups only
+  .leave        Make the bot leave this group.  (aliases: .gtfo)
+                usage: *.leave*
+Make the bot leave this group.
+• Category: group
+• Usage: .leave
+• Aliases: .gtfo
+• Requires: group admins, groups only
+  .mute         Close the group so only admins can send messages.  (aliases: .close, .lock)
+                usage: *.mute*
+Close the group so only admins can send messages.
+• Category: group
+• Usage: .mute
+• Aliases: .close, .lock
+• Requires: group admins, bot must be an admin, groups only
+  .promote      Make members group admins.  (aliases: .admin)
+                usage: *.promote*
+Make members group admins.
+• Category: group
+• Usage: .promote @user  (or reply to a message)
+• Aliases: .admin
+• Requires: group admins, bot must be an admin, groups only
+  .resetlink    Revoke the current invite link and create a new one.  (aliases: .revokelink, .resetgclink)
+                usage: *.resetlink*
+Revoke the current invite link and create a new one.
+• Category: group
+• Usage: .resetlink
+• Aliases: .revokelink, .resetgclink
+• Requires: group admins, bot must be an admin, groups only
+  .setdesc      Change the group description.  (aliases: .setdescription)
+                usage: *.setdesc*
+Change the group description.
+• Category: group
+• Usage: .setdesc <text>
+• Aliases: .setdescription
+• Requires: group admins, bot must be an admin, groups only
+  .setname      Change the group name.  (aliases: .setsubject)
+                usage: *.setname*
+Change the group name.
+• Category: group
+• Usage: .setname <new name>
+• Aliases: .setsubject
+• Requires: group admins, bot must be an admin, groups only
+  .tagall       Mention everyone in the group.  (aliases: .everyone)
+                usage: *.tagall*
+Mention everyone in the group.
+• Category: group
+• Usage: .tagall [message]
+• Aliases: .everyone
+• Requires: group admins, groups only
+  .unmute       Open the group so everyone can send messages.  (aliases: .open, .unlock)
+                usage: *.unmute*
+Open the group so everyone can send messages.
+• Category: group
+• Usage: .unmute
+• Aliases: .open, .unlock
+• Requires: group admins, bot must be an admin, groups only
+  .welcome      Turn welcome messages on/off and customize them.  (aliases: .setwelcome)
+                usage: *.welcome*
+Turn welcome messages on/off and customize them.
+• Category: group
+• Usage: .welcome on|off|set <text>|reset|preview
+• Aliases: .setwelcome
+• Requires: group admins, groups only
+
+[FUN]
+  .8ball        Ask the magic 8-ball a yes/no question.  (aliases: .eightball, .magic8)
+                usage: *.8ball*
+Ask the magic 8-ball a yes/no question.
+• Category: fun
+• Usage: .8ball <question>
+• Aliases: .eightball, .magic8
+  .dare         Give a dare.  (aliases: .dares)
+                usage: *.dare*
+Give a dare.
+• Category: fun
+• Usage: .dare
+• Aliases: .dares
+  .fact         Tell a random fact.  (aliases: .facts)
+                usage: *.fact*
+Tell a random fact.
+• Category: fun
+• Usage: .fact
+• Aliases: .facts
+  .flip         Flip a coin.  (aliases: .coin, .coinflip)
+                usage: *.flip*
+Flip a coin.
+• Category: fun
+• Usage: .flip
+• Aliases: .coin, .coinflip
+  .joke         Tell a joke.  (aliases: .jokes)
+                usage: *.joke*
+Tell a joke.
+• Category: fun
+• Usage: .joke
+• Aliases: .jokes
+  .meme         Send a random meme.  (aliases: .memes)
+                usage: *.meme*
+Send a random meme.
+• Category: fun
+• Usage: .meme
+• Aliases: .memes
+  .pick         Pick a random option from a list.  (aliases: .choose)
+                usage: *.pick*
+Pick a random option from a list.
+• Category: fun
+• Usage: .pick pizza, burger, sushi
+• Aliases: .choose
+  .quote        Random inspirational quote.  (aliases: .inspire)
+                usage: *.quote*
+Random inspirational quote.
+• Category: fun
+• Usage: .quote
+• Aliases: .inspire
+  .rate         Rate something from 0 to 100.  (aliases: .score)
+                usage: *.rate*
+Rate something from 0 to 100.
+• Category: fun
+• Usage: .rate <something>
+• Aliases: .score
+  .roll         Roll dice (default: one six-sided die).  (aliases: .dice)
+                usage: *.roll*
+Roll dice (default: one six-sided die).
+• Category: fun
+• Usage: .roll [NdM]   e.g. .roll 2d6
+• Aliases: .dice
+  .ship         Ship two names and get a compatibility score.  (aliases: .love)
+                usage: *.ship*
+Ship two names and get a compatibility score.
+• Category: fun
+• Usage: .ship <name> <name>   or   .ship @a @b
+• Aliases: .love
+  .truth        Ask a truth question.  (aliases: .truths)
+                usage: *.truth*
+Ask a truth question.
+• Category: fun
+• Usage: .truth
+• Aliases: .truths
+
+[OWNER]
+  .allow        Manage users allowed to use the bot in private mode: allow, disallow, allowlist.  (aliases: .allowlist, .disallow, .unallow)
+                usage: *.allow*
+Manage users allowed to use the bot in private mode: allow, disallow, allowlist.
+• Category: owner
+• Usage: .allow @user|<number>   |   .disallow <number>   |   .allowlist
+• Aliases: .allowlist, .disallow, .unallow
+• Requires: owner only
+  .ban          Ban a user from using the bot (also unban / banlist).  (aliases: .banuser, .unban, .banlist)
+                usage: *.ban*
+Ban a user from using the bot (also unban / banlist).
+• Category: owner
+• Usage: .ban @user [reason]   |   .ban 2348012345678   |   .unban 2348012345678   |   .banlist
+• Aliases: .banuser, .unban, .banlist
+• Requires: owner only
+  .broadcast    Send a message to every group the bot is in.  (aliases: .bc)
+                usage: *.broadcast*
+Send a message to every group the bot is in.
+• Category: owner
+• Usage: .broadcast <text>   (or reply to a message)
+• Aliases: .bc
+• Requires: owner only
+  .eval         Run JavaScript inside the bot process.  (aliases: .ev)
+                usage: *.eval*
+Run JavaScript inside the bot process.
+• Category: owner
+• Usage: .eval <code>   (or reply to a message containing code)
+• Aliases: .ev
+• Requires: owner only
+  .exec         Run a shell command on the host (dangerous, owner only).  (aliases: .shell, .run)
+                usage: *.exec*
+Run a shell command on the host (dangerous, owner only).
+• Category: owner
+• Usage: .exec <command>
+• Aliases: .shell, .run
+• Requires: owner only
+  .join         Make the bot join a group from an invite link.  (aliases: .joingroup)
+                usage: *.join*
+Make the bot join a group from an invite link.
+• Category: owner
+• Usage: .join https://chat.whatsapp.com/XXXX
+• Aliases: .joingroup
+• Requires: owner only
+  .mode         Set who can use the bot: everyone (public), owner only (self) or owner plus allowed users (private).  (aliases: .botmode, .setmode)
+                usage: *.mode*
+Set who can use the bot: everyone (public), owner only (self) or owner plus allowed users (private).
+• Category: owner
+• Usage: .mode public|self|private
+• Aliases: .botmode, .setmode
+• Requires: owner only
+  .owners       Manage owners: list them, add or remove an owner number.  (aliases: .addowner, .removeowner, .ownerlist)
+                usage: *.owners*
+Manage owners: list them, add or remove an owner number.
+• Category: owner
+• Usage: .owners   |   .addowner @user|<number>   |   .removeowner <number>
+• Aliases: .addowner, .removeowner, .ownerlist
+• Requires: owner only
+  .prefix       Change the command prefix(es). Use "none" for no prefix.  (aliases: .setprefix)
+                usage: *.prefix*
+Change the command prefix(es). Use "none" for no prefix.
+• Category: owner
+• Usage: .prefix .   |   .prefix .!/   |   .prefix none
+• Aliases: .setprefix
+• Requires: owner only
+  .reload       Reload every plugin file without restarting the bot.  (aliases: .rl)
+                usage: *.reload*
+Reload every plugin file without restarting the bot.
+• Category: owner
+• Usage: .reload
+• Aliases: .rl
+• Requires: owner only
+  .restart      Restart the bot process (works with pm2, Docker or systemd).  (aliases: .reboot)
+                usage: *.restart*
+Restart the bot process (works with pm2, Docker or systemd).
+• Category: owner
+• Usage: .restart
+• Aliases: .reboot
+• Requires: owner only
+  .setbotname   Change the bot name shown in menus and replies.  (aliases: .botname)
+                usage: *.setbotname*
+Change the bot name shown in menus and replies.
+• Category: owner
+• Usage: .setbotname <new name>
+• Aliases: .botname
+• Requires: owner only
+  .setpp        Set the profile picture of the bot account.  (aliases: .setbotpp, .botpp)
+                usage: *.setpp*
+Set the profile picture of the bot account.
+• Category: owner
+• Usage: .setpp  (reply to an image)
+• Aliases: .setbotpp, .botpp
+• Requires: owner only
+
+66 commands loaded from 7 categories.

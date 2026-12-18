@@ -1,0 +1,17 @@
+services:
+  grimy-md:
+    build: .
+    image: grimy-md:latest
+    container_name: grimy-md
+    restart: unless-stopped
+    env_file: .env
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./session:/app/session
+      - ./data:/app/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
