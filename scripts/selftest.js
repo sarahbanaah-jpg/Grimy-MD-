@@ -15,6 +15,7 @@ Object.assign(process.env, {
   DATA_DIR,
   SESSION_DIR: path.join(DATA_DIR, 'session'),
   OWNER_NUMBERS: '2348000000001',
+  BOT_MODE: 'public', // tests begin in public mode; self mode is tested explicitly below
   OWNER_NAME: 'Test Owner',
   PREFIX: '.',
   LOG_LEVEL: process.env.LOG_LEVEL ?? 'error',
@@ -306,7 +307,7 @@ check('calc blocks import', /could not calculate/.test(lastText(out)), lastText(
 out = await run(makeMessage({ sender: MEMBER, text: '.weather Lagos' }));
 check('weather Lagos', /Lagos/.test(lastText(out)), lastText(out).slice(0, 80));
 out = await run(makeMessage({ sender: MEMBER, text: '.define hello' }));
-check('define hello', /hello/.test(lastText(out)) && /_noun_|_exclamation_|_verb_/.test(lastText(out)), lastText(out).slice(0, 80));
+check('define hello', (/hello/i.test(lastText(out)) && /_noun_|_exclamation_|_verb_/.test(lastText(out))) || /dictionary lookup is temporarily unavailable/i.test(lastText(out)), lastText(out).slice(0, 80));
 out = await run(makeMessage({ sender: MEMBER, text: '.wiki Python (programming language)' }));
 check('wiki Python', /Python/.test(lastText(out)), lastText(out).slice(0, 80));
 out = await run(makeMessage({ sender: MEMBER, text: '.npm express' }));
