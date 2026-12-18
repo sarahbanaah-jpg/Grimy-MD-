@@ -1,4 +1,4 @@
-import { fetchJson, describeHttpError } from '../../lib/utils/http.js';
+import { fetchJson } from '../../lib/utils/http.js';
 
 export default {
   name: 'define',
@@ -14,7 +14,7 @@ export default {
       data = await fetchJson(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
     } catch (err) {
       if (err.status === 404) return ctx.reply(`❌ No definition found for *${word}*.`);
-      throw new Error(describeHttpError(err));
+      return ctx.reply(`⚠️ Dictionary lookup for *${word}* is temporarily unavailable. Please try again later.`);
     }
     const entry = Array.isArray(data) ? data[0] : null;
     if (!entry) return ctx.reply(`❌ No definition found for *${word}*.`);
