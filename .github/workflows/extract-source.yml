@@ -2,6 +2,10 @@ name: Extract bot source archive
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/extract-source.yml'
 
 permissions:
   contents: write
