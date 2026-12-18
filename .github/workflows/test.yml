@@ -20,7 +20,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Node.js 22
-        uses: actions/setup-node@1e60f620b9541d4d3c8b3f4f6d3a3b6b1c9f2b3a
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 22
           cache: npm
