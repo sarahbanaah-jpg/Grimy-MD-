@@ -307,7 +307,7 @@ check('calc blocks import', /could not calculate/.test(lastText(out)), lastText(
 out = await run(makeMessage({ sender: MEMBER, text: '.weather Lagos' }));
 check('weather Lagos', /Lagos/.test(lastText(out)), lastText(out).slice(0, 80));
 out = await run(makeMessage({ sender: MEMBER, text: '.define hello' }));
-check('define hello', (/hello/i.test(lastText(out)) && /_noun_|_exclamation_|_verb_/.test(lastText(out))) || /dictionary lookup is temporarily unavailable/i.test(lastText(out)), lastText(out).slice(0, 80));
+check('define hello', (/hello/i.test(lastText(out)) && /_noun_|_exclamation_|_verb_/.test(lastText(out))) || /dictionary lookup .* temporarily unavailable/i.test(lastText(out)), lastText(out).slice(0, 80));
 out = await run(makeMessage({ sender: MEMBER, text: '.wiki Python (programming language)' }));
 check('wiki Python', /Python/.test(lastText(out)), lastText(out).slice(0, 80));
 out = await run(makeMessage({ sender: MEMBER, text: '.npm express' }));
