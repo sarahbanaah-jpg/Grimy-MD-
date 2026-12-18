@@ -1,0 +1,87 @@
+name: Extract bot source archive
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Safely extract source files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, zipfile, pathlib, shutil
+
+          archive = pathlib.Path("grimy-md.zip")
+          if not archive.is_file():
+              raise SystemExit("grimy-md.zip was not found in the repository root.")
+
+          temp = pathlib.Path("/tmp/grimy-md-extract")
+          shutil.rmtree(temp, ignore_errors=True)
+          temp.mkdir(parents=True)
+
+          with zipfile.ZipFile(archive) as z:
+              members = []
+              for info in z.infolist():
+                  name = info.filename.replace("\\", "/")
+                  p = pathlib.PurePosixPath(name)
+                  if p.is_absolute() or ".." in p.parts:
+                      continue
+                  if not name or info.is_dir():
+                      continue
+                  low = name.lower()
+                  parts = [x.lower() for x in p.parts]
+                  if any(x in {"node_modules", ".git", "session", "sessions", "logs", "data"} for x in parts):
+                      continue
+                  base = p.name.lower()
+                  if base == ".env" or base.endswith((".log", ".pem", ".key")):
+                      continue
+                  if base in {"creds.json", "credentials.json", "auth_info.json", "app-state-sync-key.json"}:
+                      continue
+                  members.append((info, p))
+
+              # Strip a shared wrapper directory if every file is inside one.
+              paths = [p for _, p in members]
+              roots = {p.parts[0] for p in paths if len(p.parts) > 1}
+              strip_root = len(roots) == 1 and all(len(p.parts) > 1 and p.parts[0] in roots for p in paths)
+
+              for info, p in members:
+                  rel = pathlib.PurePosixPath(* (p.parts[1:] if strip_root else p.parts))
+                  if not rel.parts:
+                      continue
+                  dest = temp.joinpath(*rel.parts)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(info) as src, open(dest, "wb") as out:
+                      shutil.copyfileobj(src, out)
+
+          # Copy extracted source into the repository, preserving the repository README.
+          for item in temp.iterdir():
+              target = pathlib.Path(item.name)
+              if target.name == "README.md" and target.exists():
+                  continue
+              if target.is_dir():
+                  if target.exists():
+                      shutil.rmtree(target)
+                  shutil.copytree(item, target)
+              else:
+                  shutil.copy2(item, target)
+          PY
+
+      - name: Commit extracted source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new source files to commit."
+          else
+            git commit -m "Extract GRIMY MD source files"
+            git push
+          fi
